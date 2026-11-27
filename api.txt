@@ -1,1 +1,1 @@
-https://YOUR DOMEN/like?uid={uid}&region={region}&key=H4XSKY0
+https://h4-xsky-0-official-like-api.vercel.app/like?uid={uid}&region={region}&key=H4XSKY0
