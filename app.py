@@ -14,18 +14,13 @@ from collections import OrderedDict
 
 app = Flask(__name__)
 
-
-@app.route("/", methods=["GET"])
-def home():
-    return jsonify({"status": "ok", "service": "LIKE API", "endpoints": ["/like", "/remain"]})
-
 # ✅ Valid API keys
 VALID_API_KEYS = {
-    "H4XSKY0"  # don't change warna api or bot dono nhi chalega 
+    "ZEXXY"  # don't change warna api or bot dono nhi chalega 
 }
 
 # 🔢 Like limit tracking
-daily_limit = 20
+daily_limit = 200
 used_count = 0
 
 
@@ -267,7 +262,5 @@ def remain_info():
     return jsonify(data)
 
 
-if __name__ == "__main__":
-    import os
-    port = int(os.environ.get("PORT", 5000))
-    app.run(host="0.0.0.0", port=port, debug=False, use_reloader=False)
+if __name__ == '__main__':
+    app.run(debug=True, use_reloader=False)
